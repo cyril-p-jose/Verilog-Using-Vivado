@@ -11,6 +11,4 @@ module full_adder(
     and g3(e,a,b);
     and g4(f,d,c);
     or g5(carry,e,f);
-//assign sum=a^b^c;
-//assign carry=(a&b)|((a^b)&c);//(a&b)|(b&c)|(a&C)
 endmodule
