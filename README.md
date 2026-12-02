@@ -353,6 +353,13 @@ Check your connection and whether a firewall, proxy, or college network policy i
 | 🔌 Hardware Setup | [Cable Driver Installation](https://docs.amd.com/r/2023.2-English/ug973-vivado-release-notes-install-license/Installing-Cable-Drivers) |
 
 ---
+## Getting Started
+
+Learn how to create a Verilog project,
+write code, run synthesis, and perform
+behavioral simulation using Vivado 2023.2.
+
+📘 [How to Use Vivado](How_to_Use_Vivado.md)
 
 <div align="center">
 
